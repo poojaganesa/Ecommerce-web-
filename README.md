@@ -1,4 +1,4 @@
-E-Commerce Web App "Stall" nu build panniten:
+ E-Commerce Web App "Stall" nu build panniten:
 
 - **Login** with role choice — Customer or Admin
 - **Product catalog** with search, add-to-cart, stock tracking
